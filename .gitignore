@@ -1,0 +1,42 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv
+venv
+ENV
+venv.bak
+ENV.bak
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr
+frontend/*.local
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large Data (Optional but recommended)
+Rotten_Tomatoes_Movie.csv
+*.xls
+*.xlsx
